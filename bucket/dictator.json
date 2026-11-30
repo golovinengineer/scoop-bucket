@@ -7,7 +7,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/golovinengineer/canopen-dictator/releases/download/v0.3.0/Dictator-0.3.0-windows-x64.zip",
-            "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+            "hash": "ffc26443d3b555303435c90e98466a166c3692f95c29b9af108dfddb87a32d75"
         }
     },
     "bin": "dictator.exe",
