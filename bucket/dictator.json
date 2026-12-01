@@ -1,13 +1,13 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "CANopen object dictionary editor",
     "homepage": "https://github.com/golovinengineer/canopen-dictator",
     "license": "MIT|Apache-2.0",
     "notes": "To use Dictator from CMake (find_package(Dictator)), run once: dictator cmake install",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/golovinengineer/canopen-dictator/releases/download/v0.3.0/Dictator-0.3.0-windows-x64.zip",
-            "hash": "ffc26443d3b555303435c90e98466a166c3692f95c29b9af108dfddb87a32d75"
+            "url": "https://github.com/golovinengineer/canopen-dictator/releases/download/v0.4.0/Dictator-0.4.0-windows-x64.zip",
+            "hash": "0a0b670fae63d6dcd539c3060e023ff6528b96008e503d39308c850f3ef04165"
         }
     },
     "bin": "dictator.exe",
