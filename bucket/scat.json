@@ -1,13 +1,13 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Serial terminal for embedded developers",
     "homepage": "https://github.com/golovinengineer/scat",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/golovinengineer/scat/releases/download/v0.2.0/scat-0.2.0-x86_64-pc-windows-msvc.zip",
-            "hash": "11cd8f15ad843d35a9ff6c7e19d24e2a1254496e59d8e7e12010a12849d6bb22",
-            "extract_dir": "scat-0.2.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/golovinengineer/scat/releases/download/v0.2.1/scat-0.2.1-x86_64-pc-windows-msvc.zip",
+            "hash": "96c9e05522e23d17dcd38620f910362a41cb58743afe62a1fbf9d50827daa13b",
+            "extract_dir": "scat-0.2.1-x86_64-pc-windows-msvc"
         }
     },
     "bin": "scat.exe",
